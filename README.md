@@ -1,7 +1,7 @@
 ![Dustfall — Snap to vanish. Snap to return.](screenshots/banner.png)
 
 <p align="center">
-  <strong><a href="https://dustfall-itsyouradi.netlify.app/">Launch Dustfall</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://dustfall-itsyouradi.pages.dev/">Launch Dustfall</a></strong> &nbsp; · &nbsp;
   <a href="#try-it">Try the demo</a> &nbsp; · &nbsp;
   <a href="#on-a-phone">Mobile gallery</a> &nbsp; · &nbsp;
   <a href="#controls">Controls</a>
@@ -9,11 +9,11 @@
 
 A finger snap freezes one frame from your camera. Thousands of particles carry its colors away. Snap again halfway through and the particles turn around, retrace their paths and blend back into the live feed.
 
-[![Dustfall’s start screen with a monochrome portrait, Start camera and Try demo](screenshots/desktop-home.webp)](https://dustfall-itsyouradi.netlify.app/)
+[![Dustfall’s start screen with a monochrome portrait, Start camera and Try demo](screenshots/desktop-home.webp)](https://dustfall-itsyouradi.pages.dev/)
 
 ## Try it
 
-**Without a camera** — Open [Dustfall](https://dustfall-itsyouradi.netlify.app/) and select **Try demo**. The bundled portrait runs through the same effect without requesting camera or microphone access. Select **Restore** to bring it back or **Replay demo** for another pass.
+**Without a camera** — Open [Dustfall](https://dustfall-itsyouradi.pages.dev/) and select **Try demo**. The bundled portrait runs through the same effect without requesting camera or microphone access. Select **Restore** to bring it back or **Replay demo** for another pass.
 
 | The dissolve begins | Particles drift away |
 | :---: | :---: |
